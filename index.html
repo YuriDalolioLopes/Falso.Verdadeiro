@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartões de Notícias</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Desafio: Verdadeiro ou Falso?</h1>
+
+  <div class="card" onclick="this.classList.toggle('flipped')">
+    <div class="front">
+      📢 Vacinas contra a Covid-19 alteram o DNA das pessoas.
+    </div>
+    <div class="back">
+      ❌ FALSA<br>
+      As vacinas de mRNA não entram no núcleo das células, onde fica o DNA. Não alteram o material genético.
+    </div>
+  </div>
+
+  <div class="card" onclick="this.classList.toggle('flipped')">
+    <div class="front">
+      📢 O governo criou uma taxa para cobrar imposto sobre todas as transferências feitas pelo Pix.
+    </div>
+    <div class="back">
+      ❌ FALSA<br>
+      Não existe imposto sobre transferências via Pix. É apenas um meio de pagamento.
+    </div>
+  </div>
+
+  <div class="card" onclick="this.classList.toggle('flipped')">
+    <div class="front">
+      📢 A Grande Muralha da China pode ser vista da Lua a olho nu.
+    </div>
+    <div class="back">
+      ❌ FALSA<br>
+      Astronautas confirmam: não é possível ver a Muralha da Lua a olho nu.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
